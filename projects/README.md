@@ -26,6 +26,7 @@ pNN-name/
 
 | ID | Project | Phase | Status |
 |---|---|---|---|
+| P00 | python-warmup | 00 | ⬜ |
 | P01.1 | bytekit | 01 | ⬜ |
 | P01.2 | merkle | 01 | ⬜ |
 | P01.3 | field | 01 | ⬜ |
