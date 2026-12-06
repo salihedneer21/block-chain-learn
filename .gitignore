@@ -1,0 +1,51 @@
+# OS / editors
+.DS_Store
+.idea/
+.vscode/*
+!.vscode/extensions.json
+
+# Secrets: never commit keys, seeds or wallets
+.env
+.env.*
+*.key
+*.pem
+*.wallet
+wallet.dat
+*.keys
+id.json
+
+# Node data directories (regtest/signet/stagenet chains, LN nodes)
+**/bitcoin-data/
+**/regtest/
+**/signet/
+**/testnet4/
+**/stagenet/
+**/.lnd/
+**/.lightning/
+test-ledger/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.hypothesis/
+.mypy_cache/
+.ruff_cache/
+
+# Rust
+target/
+
+# JS / TS
+node_modules/
+dist/
+.next/
+
+# Foundry / Hardhat
+out/
+cache/
+broadcast/*/31337/
+
+# Solana / Anchor
+.anchor/
+**/test-ledger/
